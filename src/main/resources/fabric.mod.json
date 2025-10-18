@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "customswords",
+	"version": "${version}",
+	"name": "customswords",
+	"description": "Adding new swords to minecraft",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/customswords/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"billy.customswords.Customswords"
+		],
+        "client": [
+        "billy.customswords.CustomswordsClient"
+        ],
+		"fabric-datagen": [
+			"billy.customswords.CustomswordsDataGenerator"
+		]
+	},
+	"mixins": [
+		"customswords.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
